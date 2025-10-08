@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Songs 🎶</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #f9f7f7, #fffafa);
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      padding: 40px;
+      color: #3f3f3f;
+    }
+
+    h1 {
+      color: #3f72af;
+      font-size: 2.2em;
+    }
+
+    p {
+      font-size: 1.1em;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .song-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .song-card {
+      background: #ffffffd0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      border-radius: 16px;
+      padding: 20px;
+      width: 90%;
+      max-width: 420px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .song-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    h3 {
+      margin-bottom: 10px;
+      color: #112d4e;
+    }
+
+    audio {
+      width: 100%;
+      outline: none;
+    }
+
+    .note {
+      margin-top: 40px;
+      font-style: italic;
+      color: #6c757d;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 40px;
+      color: #3f72af;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      color: #ff8fab;
+    }
+  </style>
+</head>
+<body>
+  <h1>Our Songs 🎶</h1>
+  <p>these songs mean the world to me 🥹💙 every time i listen, i feel close to you again.</p>
+
+  <div class="song-container">
+    <div class="song-card">
+      <h3>Haven't Seen Your Smile</h3>
+      <audio controls>
+        <source src="Haven't seen your smile.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="song-card">
+      <h3>One Day, My Love</h3>
+      <audio controls>
+        <source src="One Day, My Love.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="song-card">
+      <h3>Someday In My Arms 💖</h3>
+      <audio controls>
+        <source src="Someday In My Arms 💖.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <p class="note">thank you for writing these songs for me 💙 they remind me how strong our love is, even when we’re far apart 🥺</p>
+
+  <a href="index.html">⬅ Back</a>
+  <a href="mysong.html" style="margin-left: 20px;">➡ Go Forward</a>
+</body>
+</html>
