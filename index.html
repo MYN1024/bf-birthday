@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Chanuth ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #fffafa, #ffe6e9);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      font-size: 3em;
+      color: #E0245E;
+      animation: bounce 2s infinite;
+    }
+    p {
+      font-size: 1.2em;
+      color: #112d4e;
+    }
+    a {
+      display: inline-block;
+      margin: 15px;
+      padding: 12px 20px;
+      background: #E0245E;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    a:hover {
+      background: #112d4e;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+    /* Confetti */
+    .confetti {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      background-color: red;
+      top: -10px;
+      animation: fall 3s linear infinite;
+    }
+    @keyframes fall {
+      to { transform: translateY(100vh) rotate(360deg); }
+    }
+  .bottom-center {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: flex-end;
+    gap: 40px; /* space between the two */
+    z-index: 10;
+  }
+
+  .bottom-center img {
+    max-height: 300px;
+    width: auto;
+    object-fit: contain;
+    pointer-events: none;
+    animation: floaty 4s ease-in-out infinite;
+  }
+
+  @keyframes floaty {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+ 
+  </style>
+</head>
+<body>
+  <h1>Happy Birthday, My Love ❤️</h1>
+  <p>Chanuth, you’re the best thing that ever happened to me 🥺💖<br>
+  Even though we can't be together today, I wanted to give you something that feels like us. 🥰<br>
+  This website is all for you, made with love. 💝</p>
+
+  <a href="gallery.html">📸 Memories</a>
+  <a href="letters.html">💌 Love Notes</a>
+  <a href="song.html">🎶 Our Songs</a>
+
+   <div class="bottom-center">
+    <img src="3.png" alt="left image" class="img-left">
+    <img src="1.gif" alt="right gif" class="img-right">
+  </div>
+
+  <script>
+    // Confetti generator
+    for (let i = 0; i < 50; i++) {
+      let c = document.createElement("div");
+      c.className = "confetti";
+      c.style.left = Math.random() * 100 + "vw";
+      c.style.backgroundColor = `hsl(${Math.random() * 360},100%,50%)`;
+      c.style.animationDuration = 2 + Math.random() * 3 + "s";
+      document.body.appendChild(c);
+    }
+  </script>
+</body>
+</html>
